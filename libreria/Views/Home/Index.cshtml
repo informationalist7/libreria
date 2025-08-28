@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+@foreach (var item in Model)
+{
+<div class="card">
+    <div class="card-image">
+            <img src="data:@item.ImageMimeType;base64,@Convert.ToBase64String(item.ImageData)" alt="@item.Name" />
+    </div>
+    <div class="card-body">
+        <h2 class="card-title">@Model.Name</h2>
+        <div class="price">@Model.Price</div>
+        <button class="btn">Купити</button>
+    </div>
+</div>
+}
+
